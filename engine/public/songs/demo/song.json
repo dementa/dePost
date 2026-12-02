@@ -1,0 +1,269 @@
+{
+  "slug": "demo",
+  "title": "Still Ours",
+  "artist": "Demo",
+  "audio": "songs/demo/song.mp3",
+  "durationMs": 21900,
+  "lines": [
+    {
+      "words": [
+        {
+          "text": "City",
+          "startMs": 1200,
+          "endMs": 1460
+        },
+        {
+          "text": "lights",
+          "startMs": 1500,
+          "endMs": 1760
+        },
+        {
+          "text": "are",
+          "startMs": 1800,
+          "endMs": 2060
+        },
+        {
+          "text": "fading",
+          "startMs": 2100,
+          "endMs": 2360
+        },
+        {
+          "text": "out",
+          "startMs": 2400,
+          "endMs": 2660
+        }
+      ],
+      "emphasis": 3
+    },
+    {
+      "words": [
+        {
+          "text": "But",
+          "startMs": 3600,
+          "endMs": 3860
+        },
+        {
+          "text": "I",
+          "startMs": 3900,
+          "endMs": 4160
+        },
+        {
+          "text": "still",
+          "startMs": 4200,
+          "endMs": 4460
+        },
+        {
+          "text": "hear",
+          "startMs": 4500,
+          "endMs": 4760
+        },
+        {
+          "text": "your",
+          "startMs": 4800,
+          "endMs": 5060
+        },
+        {
+          "text": "voice",
+          "startMs": 5100,
+          "endMs": 5360
+        }
+      ],
+      "emphasis": 5
+    },
+    {
+      "words": [
+        {
+          "text": "Every",
+          "startMs": 6300,
+          "endMs": 6560
+        },
+        {
+          "text": "street",
+          "startMs": 6600,
+          "endMs": 6860
+        },
+        {
+          "text": "we",
+          "startMs": 6900,
+          "endMs": 7160
+        },
+        {
+          "text": "used",
+          "startMs": 7200,
+          "endMs": 7460
+        },
+        {
+          "text": "to",
+          "startMs": 7500,
+          "endMs": 7760
+        },
+        {
+          "text": "own",
+          "startMs": 7800,
+          "endMs": 8060
+        }
+      ],
+      "emphasis": null
+    },
+    {
+      "words": [
+        {
+          "text": "Turns",
+          "startMs": 9000,
+          "endMs": 9260
+        },
+        {
+          "text": "to",
+          "startMs": 9300,
+          "endMs": 9560
+        },
+        {
+          "text": "echoes",
+          "startMs": 9600,
+          "endMs": 9860
+        },
+        {
+          "text": "in",
+          "startMs": 9900,
+          "endMs": 10160
+        },
+        {
+          "text": "the",
+          "startMs": 10200,
+          "endMs": 10460
+        },
+        {
+          "text": "noise",
+          "startMs": 10500,
+          "endMs": 10760
+        }
+      ],
+      "emphasis": 5
+    },
+    {
+      "words": [
+        {
+          "text": "So",
+          "startMs": 11700,
+          "endMs": 11960
+        },
+        {
+          "text": "hold",
+          "startMs": 12000,
+          "endMs": 12260
+        },
+        {
+          "text": "me",
+          "startMs": 12300,
+          "endMs": 12560
+        },
+        {
+          "text": "like",
+          "startMs": 12600,
+          "endMs": 12860
+        }
+      ],
+      "emphasis": null
+    },
+    {
+      "words": [
+        {
+          "text": "We're",
+          "startMs": 13800,
+          "endMs": 14060
+        },
+        {
+          "text": "running",
+          "startMs": 14100,
+          "endMs": 14360
+        },
+        {
+          "text": "out",
+          "startMs": 14400,
+          "endMs": 14660
+        },
+        {
+          "text": "of",
+          "startMs": 14700,
+          "endMs": 14960
+        },
+        {
+          "text": "time",
+          "startMs": 15000,
+          "endMs": 15260
+        }
+      ],
+      "emphasis": 4
+    },
+    {
+      "words": [
+        {
+          "text": "Hold",
+          "startMs": 16200,
+          "endMs": 16460
+        },
+        {
+          "text": "me",
+          "startMs": 16500,
+          "endMs": 16760
+        },
+        {
+          "text": "like",
+          "startMs": 16800,
+          "endMs": 17060
+        }
+      ],
+      "emphasis": null
+    },
+    {
+      "words": [
+        {
+          "text": "The",
+          "startMs": 18000,
+          "endMs": 18260
+        },
+        {
+          "text": "night",
+          "startMs": 18300,
+          "endMs": 18560
+        },
+        {
+          "text": "is",
+          "startMs": 18600,
+          "endMs": 18860
+        },
+        {
+          "text": "still",
+          "startMs": 18900,
+          "endMs": 19160
+        },
+        {
+          "text": "ours",
+          "startMs": 19200,
+          "endMs": 19460
+        }
+      ],
+      "emphasis": 4
+    }
+  ],
+  "clip": {
+    "startMs": 900,
+    "endMs": 21400,
+    "reason": "demo"
+  },
+  "style": {
+    "template": "kinetic",
+    "font": "Anton",
+    "palette": {
+      "background": "#0B0A1A",
+      "backgroundAlt": "#3B1C6E",
+      "text": "#F4EFFF",
+      "accent": "#FF4D8D"
+    },
+    "mood": "late-night neon longing",
+    "energy": "high",
+    "animation": "pop",
+    "transition": "fade-up",
+    "effect": "glow"
+  }
+}

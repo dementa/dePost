@@ -1,0 +1,655 @@
+{
+  "slug": "missing",
+  "audio": "songs/missing/song.mp3",
+  "durationMs": 60349,
+  "title": "Missing",
+  "artist": "Japy Lwanga",
+  "lines": [
+    {
+      "words": [
+        {
+          "text": "I",
+          "startMs": 1875,
+          "endMs": 2059
+        },
+        {
+          "text": "feel",
+          "startMs": 2099,
+          "endMs": 2507
+        },
+        {
+          "text": "you",
+          "startMs": 2547,
+          "endMs": 2880
+        },
+        {
+          "text": "though",
+          "startMs": 2920,
+          "endMs": 3477
+        }
+      ],
+      "emphasis": 3
+    },
+    {
+      "words": [
+        {
+          "text": "bakulumye",
+          "startMs": 3517,
+          "endMs": 4297
+        },
+        {
+          "text": "omutima",
+          "startMs": 4337,
+          "endMs": 4969
+        },
+        {
+          "text": "nebasaako",
+          "startMs": 5009,
+          "endMs": 5790
+        },
+        {
+          "text": "kirimasala",
+          "startMs": 5830,
+          "endMs": 6685
+        }
+      ],
+      "emphasis": 3
+    },
+    {
+      "words": [
+        {
+          "text": "Nine",
+          "startMs": 6875,
+          "endMs": 7213
+        },
+        {
+          "text": "kikeso",
+          "startMs": 7253,
+          "endMs": 7717
+        }
+      ],
+      "emphasis": 1
+    },
+    {
+      "emphasis": 0,
+      "words": [
+        {
+          "text": "how",
+          "startMs": 7757,
+          "endMs": 7920
+        },
+        {
+          "text": "about",
+          "startMs": 7950,
+          "endMs": 8113
+        },
+        {
+          "text": "you",
+          "startMs": 8143,
+          "endMs": 8306
+        },
+        {
+          "text": "let",
+          "startMs": 8336,
+          "endMs": 8498
+        },
+        {
+          "text": "me",
+          "startMs": 8528,
+          "endMs": 8691
+        },
+        {
+          "text": "in",
+          "startMs": 8721,
+          "endMs": 8884
+        }
+      ]
+    },
+    {
+      "words": [
+        {
+          "text": "I",
+          "startMs": 8954,
+          "endMs": 9103
+        },
+        {
+          "text": "live",
+          "startMs": 9143,
+          "endMs": 9480
+        },
+        {
+          "text": "all",
+          "startMs": 9520,
+          "endMs": 9795
+        },
+        {
+          "text": "this",
+          "startMs": 9835,
+          "endMs": 10173
+        }
+      ],
+      "emphasis": 1
+    },
+    {
+      "words": [
+        {
+          "text": "hurting",
+          "startMs": 10213,
+          "endMs": 10740
+        },
+        {
+          "text": "in",
+          "startMs": 10780,
+          "endMs": 10992
+        },
+        {
+          "text": "the",
+          "startMs": 11032,
+          "endMs": 11307
+        },
+        {
+          "text": "past",
+          "startMs": 11347,
+          "endMs": 11685
+        }
+      ],
+      "emphasis": 0
+    },
+    {
+      "words": [
+        {
+          "text": "A",
+          "startMs": 11875,
+          "endMs": 12034
+        },
+        {
+          "text": "lot",
+          "startMs": 12074,
+          "endMs": 12367
+        },
+        {
+          "text": "of",
+          "startMs": 12407,
+          "endMs": 12633
+        },
+        {
+          "text": "girls",
+          "startMs": 12673,
+          "endMs": 13098
+        },
+        {
+          "text": "though",
+          "startMs": 13138,
+          "endMs": 13630
+        }
+      ],
+      "emphasis": 3
+    },
+    {
+      "words": [
+        {
+          "text": "bagala",
+          "startMs": 13670,
+          "endMs": 14162
+        },
+        {
+          "text": "kubeera",
+          "startMs": 14202,
+          "endMs": 14760
+        },
+        {
+          "text": "nange",
+          "startMs": 14800,
+          "endMs": 15225
+        },
+        {
+          "text": "every",
+          "startMs": 15265,
+          "endMs": 15691
+        },
+        {
+          "text": "single",
+          "startMs": 15731,
+          "endMs": 16223
+        }
+      ],
+      "emphasis": 1
+    },
+    {
+      "words": [
+        {
+          "text": "minute",
+          "startMs": 16263,
+          "endMs": 16754
+        },
+        {
+          "text": "of",
+          "startMs": 16794,
+          "endMs": 17020
+        },
+        {
+          "text": "the",
+          "startMs": 17060,
+          "endMs": 17353
+        },
+        {
+          "text": "day",
+          "startMs": 17393,
+          "endMs": 17685
+        }
+      ],
+      "emphasis": 0
+    },
+    {
+      "words": [
+        {
+          "text": "Don't",
+          "startMs": 17875,
+          "endMs": 18234
+        },
+        {
+          "text": "mind",
+          "startMs": 18274,
+          "endMs": 18632
+        },
+        {
+          "text": "them",
+          "startMs": 18672,
+          "endMs": 19031
+        }
+      ],
+      "emphasis": 1
+    },
+    {
+      "words": [
+        {
+          "text": "njagala",
+          "startMs": 19071,
+          "endMs": 19629
+        },
+        {
+          "text": "kubeera",
+          "startMs": 19669,
+          "endMs": 20227
+        },
+        {
+          "text": "naawe",
+          "startMs": 20267,
+          "endMs": 20692
+        },
+        {
+          "text": "for",
+          "startMs": 20732,
+          "endMs": 21024
+        },
+        {
+          "text": "the",
+          "startMs": 21064,
+          "endMs": 21356
+        }
+      ],
+      "emphasis": 0
+    },
+    {
+      "words": [
+        {
+          "text": "rest",
+          "startMs": 21396,
+          "endMs": 21755
+        },
+        {
+          "text": "of",
+          "startMs": 21795,
+          "endMs": 22021
+        },
+        {
+          "text": "my",
+          "startMs": 22061,
+          "endMs": 22286
+        },
+        {
+          "text": "days",
+          "startMs": 22326,
+          "endMs": 22685
+        }
+      ],
+      "emphasis": 0
+    },
+    {
+      "words": [
+        {
+          "text": "I",
+          "startMs": 22875,
+          "endMs": 23020
+        },
+        {
+          "text": "want",
+          "startMs": 23060,
+          "endMs": 23390
+        },
+        {
+          "text": "to",
+          "startMs": 23430,
+          "endMs": 23637
+        }
+      ],
+      "emphasis": null
+    },
+    {
+      "words": [
+        {
+          "text": "heal",
+          "startMs": 23677,
+          "endMs": 24007
+        },
+        {
+          "text": "you",
+          "startMs": 24047,
+          "endMs": 24315
+        },
+        {
+          "text": "babe",
+          "startMs": 24355,
+          "endMs": 24685
+        }
+      ],
+      "emphasis": 0
+    },
+    {
+      "words": [
+        {
+          "text": "Nze",
+          "startMs": 24875,
+          "endMs": 25670
+        },
+        {
+          "text": "nkulambuze",
+          "startMs": 25710,
+          "endMs": 27674
+        }
+      ],
+      "emphasis": 1
+    },
+    {
+      "emphasis": 1,
+      "words": [
+        {
+          "text": "kuwonye",
+          "startMs": 27714,
+          "endMs": 28927
+        },
+        {
+          "text": "omutima",
+          "startMs": 28957,
+          "endMs": 30170
+        },
+        {
+          "text": "guluma",
+          "startMs": 30200,
+          "endMs": 31412
+        },
+        {
+          "text": "luma",
+          "startMs": 31442,
+          "endMs": 32655
+        }
+      ]
+    },
+    {
+      "words": [
+        {
+          "text": "Tosobola",
+          "startMs": 32875,
+          "endMs": 34182
+        },
+        {
+          "text": "amaziga",
+          "startMs": 34222,
+          "endMs": 35395
+        }
+      ],
+      "emphasis": 0
+    },
+    {
+      "words": [
+        {
+          "text": "sirumya",
+          "startMs": 35435,
+          "endMs": 36607
+        },
+        {
+          "text": "mutima",
+          "startMs": 36647,
+          "endMs": 37685
+        }
+      ],
+      "emphasis": 0
+    },
+    {
+      "words": [
+        {
+          "text": "Tula",
+          "startMs": 37875,
+          "endMs": 38691
+        },
+        {
+          "text": "okukaliyaa..",
+          "startMs": 38731,
+          "endMs": 40261
+        }
+      ],
+      "emphasis": 1
+    },
+    {
+      "emphasis": 0,
+      "words": [
+        {
+          "text": "bear",
+          "startMs": 40301,
+          "endMs": 41399
+        },
+        {
+          "text": "nkutwale",
+          "startMs": 41429,
+          "endMs": 42527
+        },
+        {
+          "text": "jjengenda",
+          "startMs": 42557,
+          "endMs": 43655
+        }
+      ]
+    },
+    {
+      "words": [
+        {
+          "text": "Tobusabusa",
+          "startMs": 43875,
+          "endMs": 44904
+        },
+        {
+          "text": "nga",
+          "startMs": 44944,
+          "endMs": 45349
+        },
+        {
+          "text": "love",
+          "startMs": 45389,
+          "endMs": 45883
+        },
+        {
+          "text": "jjanina",
+          "startMs": 45923,
+          "endMs": 46685
+        }
+      ],
+      "emphasis": 0
+    },
+    {
+      "emphasis": 0,
+      "words": [
+        {
+          "text": "Eby'abakulumya",
+          "startMs": 46875,
+          "endMs": 47548
+        },
+        {
+          "text": "nga",
+          "startMs": 47578,
+          "endMs": 48250
+        },
+        {
+          "text": "wandibirese",
+          "startMs": 48280,
+          "endMs": 48953
+        },
+        {
+          "text": "emabega",
+          "startMs": 48983,
+          "endMs": 49655
+        }
+      ]
+    },
+    {
+      "words": [
+        {
+          "text": "Deep",
+          "startMs": 49875,
+          "endMs": 50288
+        },
+        {
+          "text": "inside",
+          "startMs": 50328,
+          "endMs": 50892
+        }
+      ],
+      "emphasis": 1
+    },
+    {
+      "words": [
+        {
+          "text": "you",
+          "startMs": 50932,
+          "endMs": 51269
+        },
+        {
+          "text": "know",
+          "startMs": 51309,
+          "endMs": 51722
+        },
+        {
+          "text": "what",
+          "startMs": 51762,
+          "endMs": 52175
+        }
+      ],
+      "emphasis": 1
+    },
+    {
+      "words": [
+        {
+          "text": "you",
+          "startMs": 52215,
+          "endMs": 52553
+        },
+        {
+          "text": "been",
+          "startMs": 52593,
+          "endMs": 53006
+        },
+        {
+          "text": "missing",
+          "startMs": 53046,
+          "endMs": 53685
+        }
+      ],
+      "emphasis": 2
+    },
+    {
+      "words": [
+        {
+          "text": "What",
+          "startMs": 53875,
+          "endMs": 54435
+        },
+        {
+          "text": "you",
+          "startMs": 54475,
+          "endMs": 54935
+        },
+        {
+          "text": "been",
+          "startMs": 54975,
+          "endMs": 55535
+        },
+        {
+          "text": "missing",
+          "startMs": 55575,
+          "endMs": 56435
+        }
+      ],
+      "emphasis": 3
+    }
+  ],
+  "clip": {
+    "startMs": 1500,
+    "endMs": 56100,
+    "reason": "From timestamped lyrics"
+  },
+  "style": {
+    "template": "kinetic",
+    "font": "DM Serif Display",
+    "palette": {
+      "background": "#16070F",
+      "backgroundAlt": "#8C1C4A",
+      "text": "#FFF4F7",
+      "accent": "#FF7AB0"
+    },
+    "mood": "tender late-night love",
+    "energy": "medium",
+    "animation": "rise",
+    "transition": "blur-out",
+    "effect": "shadow"
+  },
+  "design": {
+    "background": {
+      "media": [
+        {
+          "src": "songs/missing/media/v1c044g50000dc4kr4nog65r9qtvnv60-mx0jp4wv.mp4",
+          "kind": "video",
+          "look": {
+            "brightness": 1.02,
+            "contrast": 0.9,
+            "saturation": 0.75,
+            "warmth": 0.45,
+            "fade": 0.35,
+            "vignette": 0.95,
+            "grain": 0.3,
+            "panX": -7,
+            "zoom": 1.25
+          },
+          "id": "mx2fqu1a-1"
+        }
+      ],
+      "slideSeconds": 3,
+      "transition": "fade",
+      "kenBurns": true,
+      "dim": 0.45,
+      "blur": 0,
+      "tint": true
+    },
+    "layout": {
+      "fontScale": 0.5,
+      "vertical": "center",
+      "align": "center",
+      "paddingX": 185,
+      "paddingTop": 260,
+      "paddingBottom": 260,
+      "lineHeight": 1.06,
+      "letterSpacing": 0.18,
+      "wordGap": 0.26,
+      "uppercase": "auto",
+      "showCredit": false
+    }
+  }
+}

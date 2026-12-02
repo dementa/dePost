@@ -1,0 +1,502 @@
+{
+  "slug": "muyaye",
+  "audio": "songs/muyaye/song.mp3",
+  "durationMs": 49104,
+  "title": "Muyaye",
+  "artist": "Eliot",
+  "lines": [
+    {
+      "emphasis": 4,
+      "words": [
+        {
+          "text": "Kati",
+          "startMs": 0,
+          "endMs": 504
+        },
+        {
+          "text": "ngenze",
+          "startMs": 534,
+          "endMs": 1038
+        },
+        {
+          "text": "namuya",
+          "startMs": 1068,
+          "endMs": 1572
+        },
+        {
+          "text": "Ngenze",
+          "startMs": 1602,
+          "endMs": 2106
+        },
+        {
+          "text": "namuyaye",
+          "startMs": 2136,
+          "endMs": 2640
+        }
+      ]
+    },
+    {
+      "emphasis": null,
+      "words": [
+        {
+          "text": "Abalala",
+          "startMs": 2700,
+          "endMs": 3570
+        }
+      ]
+    },
+    {
+      "emphasis": null,
+      "words": [
+        {
+          "text": "mbakyaa..",
+          "startMs": 3600,
+          "endMs": 4050
+        }
+      ]
+    },
+    {
+      "emphasis": 1,
+      "words": [
+        {
+          "text": "Balala",
+          "startMs": 4400,
+          "endMs": 4840
+        },
+        {
+          "text": "mbakyaye",
+          "startMs": 4870,
+          "endMs": 5310
+        }
+      ]
+    },
+    {
+      "emphasis": 2,
+      "words": [
+        {
+          "text": "Ono",
+          "startMs": 5700,
+          "endMs": 6040
+        },
+        {
+          "text": "wange",
+          "startMs": 6070,
+          "endMs": 6410
+        },
+        {
+          "text": "kamugaa..",
+          "startMs": 6440,
+          "endMs": 6780
+        }
+      ]
+    },
+    {
+      "words": [
+        {
+          "text": "Mundeke",
+          "startMs": 7220,
+          "endMs": 7620
+        },
+        {
+          "text": "mugaye",
+          "startMs": 7620,
+          "endMs": 7960
+        }
+      ],
+      "emphasis": 1
+    },
+    {
+      "words": [
+        {
+          "text": "Omwana",
+          "startMs": 8520,
+          "endMs": 9140
+        },
+        {
+          "text": "ka",
+          "startMs": 9140,
+          "endMs": 9440
+        },
+        {
+          "text": "mulambuuze",
+          "startMs": 9440,
+          "endMs": 9900
+        }
+      ],
+      "emphasis": 2
+    },
+    {
+      "words": [
+        {
+          "text": "Neku",
+          "startMs": 10140,
+          "endMs": 10360
+        },
+        {
+          "text": "matwali",
+          "startMs": 10360,
+          "endMs": 11080
+        }
+      ],
+      "emphasis": 1
+    },
+    {
+      "emphasis": 3,
+      "words": [
+        {
+          "text": "Ze",
+          "startMs": 11080,
+          "endMs": 11503
+        },
+        {
+          "text": "kale",
+          "startMs": 11533,
+          "endMs": 11955
+        },
+        {
+          "text": "nali",
+          "startMs": 11985,
+          "endMs": 12408
+        },
+        {
+          "text": "namugana!",
+          "startMs": 12438,
+          "endMs": 12860
+        }
+      ]
+    },
+    {
+      "emphasis": 3,
+      "words": [
+        {
+          "text": "Ne",
+          "startMs": 13340,
+          "endMs": 13755
+        },
+        {
+          "text": "maama",
+          "startMs": 13785,
+          "endMs": 14200
+        },
+        {
+          "text": "yali",
+          "startMs": 14230,
+          "endMs": 14645
+        },
+        {
+          "text": "yamugana!",
+          "startMs": 14675,
+          "endMs": 15090
+        }
+      ]
+    },
+    {
+      "emphasis": 3,
+      "words": [
+        {
+          "text": "Mikwano",
+          "startMs": 15160,
+          "endMs": 15558
+        },
+        {
+          "text": "jje",
+          "startMs": 15588,
+          "endMs": 15985
+        },
+        {
+          "text": "nga",
+          "startMs": 16015,
+          "endMs": 16413
+        },
+        {
+          "text": "najibola",
+          "startMs": 16443,
+          "endMs": 16840
+        }
+      ]
+    },
+    {
+      "emphasis": 1,
+      "words": [
+        {
+          "text": "Nalimanyi",
+          "startMs": 17000,
+          "endMs": 17760
+        },
+        {
+          "text": "kibaaba",
+          "startMs": 17790,
+          "endMs": 18550
+        }
+      ]
+    },
+    {
+      "emphasis": 2,
+      "words": [
+        {
+          "text": "Ky'ekimukuba",
+          "startMs": 18760,
+          "endMs": 19523
+        },
+        {
+          "text": "Buli",
+          "startMs": 19553,
+          "endMs": 20317
+        },
+        {
+          "text": "Ssaawaa!",
+          "startMs": 20347,
+          "endMs": 21110
+        }
+      ]
+    },
+    {
+      "emphasis": 2,
+      "words": [
+        {
+          "text": "Mutima",
+          "startMs": 22280,
+          "endMs": 22702
+        },
+        {
+          "text": "yali",
+          "startMs": 22732,
+          "endMs": 23154
+        },
+        {
+          "text": "yaguwamba",
+          "startMs": 23184,
+          "endMs": 23606
+        },
+        {
+          "text": "nga",
+          "startMs": 23636,
+          "endMs": 24058
+        },
+        {
+          "text": "obusenge",
+          "startMs": 24088,
+          "endMs": 24510
+        }
+      ]
+    },
+    {
+      "emphasis": 0,
+      "words": [
+        {
+          "text": "y'abutwalaa!",
+          "startMs": 25480,
+          "endMs": 26680
+        }
+      ]
+    },
+    {
+      "emphasis": 4,
+      "words": [
+        {
+          "text": "Nga",
+          "startMs": 26800,
+          "endMs": 27406
+        },
+        {
+          "text": "angamba",
+          "startMs": 27436,
+          "endMs": 28042
+        },
+        {
+          "text": "tolaba",
+          "startMs": 28072,
+          "endMs": 28678
+        },
+        {
+          "text": "gubaalaaa!",
+          "startMs": 28708,
+          "endMs": 29314
+        },
+        {
+          "text": "Muyaye",
+          "startMs": 29344,
+          "endMs": 29950
+        }
+      ]
+    },
+    {
+      "emphasis": 1,
+      "words": [
+        {
+          "text": "Nayate",
+          "startMs": 30380,
+          "endMs": 31645
+        },
+        {
+          "text": "takyusaaa!",
+          "startMs": 31675,
+          "endMs": 32940
+        }
+      ]
+    },
+    {
+      "emphasis": 3,
+      "words": [
+        {
+          "text": "Mdimu",
+          "startMs": 33680,
+          "endMs": 34190
+        },
+        {
+          "text": "love",
+          "startMs": 34220,
+          "endMs": 34730
+        },
+        {
+          "text": "no'muyaye",
+          "startMs": 34760,
+          "endMs": 35270
+        },
+        {
+          "text": "muyaye",
+          "startMs": 35300,
+          "endMs": 35810
+        }
+      ]
+    },
+    {
+      "emphasis": 4,
+      "words": [
+        {
+          "text": "Ssuubi",
+          "startMs": 36480,
+          "endMs": 37004
+        },
+        {
+          "text": "lindi",
+          "startMs": 37034,
+          "endMs": 37558
+        },
+        {
+          "text": "mu",
+          "startMs": 37588,
+          "endMs": 38112
+        },
+        {
+          "text": "muyaye",
+          "startMs": 38142,
+          "endMs": 38666
+        },
+        {
+          "text": "muyaye",
+          "startMs": 38696,
+          "endMs": 39220
+        }
+      ]
+    },
+    {
+      "emphasis": 3,
+      "words": [
+        {
+          "text": "Abasabilila",
+          "startMs": 39280,
+          "endMs": 39718
+        },
+        {
+          "text": "mukyawee",
+          "startMs": 39748,
+          "endMs": 40185
+        },
+        {
+          "text": "abo",
+          "startMs": 40215,
+          "endMs": 40653
+        },
+        {
+          "text": "mbakyayee",
+          "startMs": 40683,
+          "endMs": 41120
+        }
+      ]
+    },
+    {
+      "words": [
+        {
+          "text": "Zenina",
+          "startMs": 42000,
+          "endMs": 42780
+        },
+        {
+          "text": "embadi",
+          "startMs": 42780,
+          "endMs": 43120
+        },
+        {
+          "text": "y'oo",
+          "startMs": 43120,
+          "endMs": 43300
+        }
+      ],
+      "emphasis": null
+    },
+    {
+      "emphasis": 1,
+      "words": [
+        {
+          "text": "Omuyaye",
+          "startMs": 43300,
+          "endMs": 43680
+        },
+        {
+          "text": "omuyaye",
+          "startMs": 43710,
+          "endMs": 44090
+        }
+      ]
+    }
+  ],
+  "clip": {
+    "startMs": 33380,
+    "endMs": 44720,
+    "reason": "Hook section with multiple repeats of “muyaye” — most recognizable and chantable part, great for loops"
+  },
+  "style": {
+    "template": "kinetic",
+    "font": "Playfair Display",
+    "palette": {
+      "background": "#0E0A2A",
+      "backgroundAlt": "#6A00FF",
+      "text": "#F8F9FF",
+      "accent": "#00FFC2"
+    },
+    "mood": "late-night street chant neon",
+    "energy": "medium",
+    "animation": "rise",
+    "transition": "blur-out"
+  },
+  "design": {
+    "background": {
+      "media": [
+        {
+          "src": "songs/muyaye/media/9251B44C-3F48-424A-833D-D958F47D7C29-mx01doc2.jpg",
+          "kind": "image"
+        }
+      ],
+      "slideSeconds": 3,
+      "transition": "fade",
+      "kenBurns": true,
+      "dim": 0.75,
+      "blur": 2,
+      "tint": true
+    },
+    "layout": {
+      "fontScale": 0.65,
+      "vertical": "center",
+      "align": "center",
+      "paddingX": 155,
+      "paddingTop": 300,
+      "paddingBottom": 520,
+      "lineHeight": 0.8,
+      "letterSpacing": 0.07,
+      "wordGap": 0.26,
+      "uppercase": "auto",
+      "showCredit": true
+    }
+  }
+}

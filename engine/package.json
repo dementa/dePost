@@ -1,0 +1,55 @@
+{
+  "name": "engine",
+  "version": "1.0.0",
+  "description": "AI-powered lyric video engine for TikTok",
+  "repository": {},
+  "license": "UNLICENSED",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "private": true,
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "@remotion/captions": "4.0.547",
+    "@remotion/cli": "4.0.547",
+    "@remotion/fonts": "4.0.547",
+    "@remotion/google-fonts": "4.0.547",
+    "@remotion/install-whisper-cpp": "4.0.547",
+    "@remotion/media": "4.0.547",
+    "@remotion/media-utils": "4.0.547",
+    "@remotion/player": "4.0.547",
+    "motion": "^12.43.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.547",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.547",
+    "@types/node": "^26.6.11",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@types/web": "0.0.166",
+    "@vitejs/plugin-react": "^4.5.2",
+    "eslint": "10.15.0",
+    "prettier": "3.8.1",
+    "tsx": "^4.23.15",
+    "typescript": "5.9.3",
+    "vite": "^6.3.5"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "upgrade": "remotion upgrade",
+    "lint": "eslint src && tsc",
+    "make": "node --env-file-if-exists=.env --import tsx scripts/make.mts",
+    "render": "node --import tsx scripts/render.ts",
+    "demo": "node --import tsx scripts/demo.ts",
+    "panel": "vite",
+    "panel:phone": "vite --host",
+    "timed": "node --import tsx scripts/timed-lyrics.ts"
+  },
+  "allowScripts": {
+    "esbuild": false
+  }
+}

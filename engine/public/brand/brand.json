@@ -1,0 +1,19 @@
+{
+  "logo": {
+    "enabled": true,
+    "file": "brand/logo.png",
+    "position": "bottom-center",
+    "size": 18,
+    "opacity": 0.75,
+    "offsetX": 0,
+    "offsetY": 0,
+    "rotation": 1,
+    "color": "original",
+    "shadow": true,
+    "show": "always",
+    "wave": true,
+    "waveSide": "below",
+    "waveStyle": "bars",
+    "waveBars": 28
+  }
+}

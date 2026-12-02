@@ -1,0 +1,555 @@
+[
+  {
+    "text": " Kati",
+    "startMs": 0,
+    "endMs": 340,
+    "timestampMs": 170,
+    "confidence": null
+  },
+  {
+    "text": " ngiti",
+    "startMs": 340,
+    "endMs": 760,
+    "timestampMs": 550,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 760,
+    "endMs": 1000,
+    "timestampMs": 880,
+    "confidence": null
+  },
+  {
+    "text": " muya",
+    "startMs": 1000,
+    "endMs": 1260,
+    "timestampMs": 1130,
+    "confidence": null
+  },
+  {
+    "text": " genzi",
+    "startMs": 1540,
+    "endMs": 1760,
+    "timestampMs": 1650,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 1760,
+    "endMs": 2020,
+    "timestampMs": 1890,
+    "confidence": null
+  },
+  {
+    "text": " muya",
+    "startMs": 2020,
+    "endMs": 2540,
+    "timestampMs": 2280,
+    "confidence": null
+  },
+  {
+    "text": " i",
+    "startMs": 2540,
+    "endMs": 2700,
+    "timestampMs": 2620,
+    "confidence": null
+  },
+  {
+    "text": " A",
+    "startMs": 2700,
+    "endMs": 3280,
+    "timestampMs": 2990,
+    "confidence": null
+  },
+  {
+    "text": " balala",
+    "startMs": 3280,
+    "endMs": 3600,
+    "timestampMs": 3440,
+    "confidence": null
+  },
+  {
+    "text": " mba",
+    "startMs": 3600,
+    "endMs": 3940,
+    "timestampMs": 3770,
+    "confidence": null
+  },
+  {
+    "text": " cha",
+    "startMs": 3940,
+    "endMs": 4080,
+    "timestampMs": 4010,
+    "confidence": null
+  },
+  {
+    "text": " balala",
+    "startMs": 4400,
+    "endMs": 4640,
+    "timestampMs": 4520,
+    "confidence": null
+  },
+  {
+    "text": " mba",
+    "startMs": 4640,
+    "endMs": 5020,
+    "timestampMs": 4830,
+    "confidence": null
+  },
+  {
+    "text": " cha",
+    "startMs": 5020,
+    "endMs": 5340,
+    "timestampMs": 5180,
+    "confidence": null
+  },
+  {
+    "text": " i",
+    "startMs": 5340,
+    "endMs": 5660,
+    "timestampMs": 5500,
+    "confidence": null
+  },
+  {
+    "text": " Unuwangi",
+    "startMs": 5700,
+    "endMs": 6380,
+    "timestampMs": 6040,
+    "confidence": null
+  },
+  {
+    "text": " ka",
+    "startMs": 6380,
+    "endMs": 6620,
+    "timestampMs": 6500,
+    "confidence": null
+  },
+  {
+    "text": " muga",
+    "startMs": 6620,
+    "endMs": 6840,
+    "timestampMs": 6730,
+    "confidence": null
+  },
+  {
+    "text": " mundeke",
+    "startMs": 7220,
+    "endMs": 7620,
+    "timestampMs": 7420,
+    "confidence": null
+  },
+  {
+    "text": " muga",
+    "startMs": 7620,
+    "endMs": 7960,
+    "timestampMs": 7790,
+    "confidence": null
+  },
+  {
+    "text": " i",
+    "startMs": 7960,
+    "endMs": 8520,
+    "timestampMs": 8240,
+    "confidence": null
+  },
+  {
+    "text": " Umwana",
+    "startMs": 8520,
+    "endMs": 9140,
+    "timestampMs": 8830,
+    "confidence": null
+  },
+  {
+    "text": " ka",
+    "startMs": 9140,
+    "endMs": 9440,
+    "timestampMs": 9290,
+    "confidence": null
+  },
+  {
+    "text": " mulambu",
+    "startMs": 9440,
+    "endMs": 9900,
+    "timestampMs": 9670,
+    "confidence": null
+  },
+  {
+    "text": " zeneku",
+    "startMs": 10140,
+    "endMs": 10360,
+    "timestampMs": 10250,
+    "confidence": null
+  },
+  {
+    "text": " matwali",
+    "startMs": 10360,
+    "endMs": 11080,
+    "timestampMs": 10720,
+    "confidence": null
+  },
+  {
+    "text": " Dekali",
+    "startMs": 11080,
+    "endMs": 11600,
+    "timestampMs": 11340,
+    "confidence": null
+  },
+  {
+    "text": " nali",
+    "startMs": 11600,
+    "endMs": 11980,
+    "timestampMs": 11790,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 11980,
+    "endMs": 12240,
+    "timestampMs": 12110,
+    "confidence": null
+  },
+  {
+    "text": " mugana",
+    "startMs": 12240,
+    "endMs": 12920,
+    "timestampMs": 12580,
+    "confidence": null
+  },
+  {
+    "text": " ne",
+    "startMs": 13340,
+    "endMs": 13460,
+    "timestampMs": 13400,
+    "confidence": null
+  },
+  {
+    "text": " mama",
+    "startMs": 13460,
+    "endMs": 13740,
+    "timestampMs": 13600,
+    "confidence": null
+  },
+  {
+    "text": " yali",
+    "startMs": 13740,
+    "endMs": 14140,
+    "timestampMs": 13940,
+    "confidence": null
+  },
+  {
+    "text": " ya",
+    "startMs": 14140,
+    "endMs": 14340,
+    "timestampMs": 14240,
+    "confidence": null
+  },
+  {
+    "text": " mugana",
+    "startMs": 14340,
+    "endMs": 15120,
+    "timestampMs": 14730,
+    "confidence": null
+  },
+  {
+    "text": " Bikwano",
+    "startMs": 15160,
+    "endMs": 15840,
+    "timestampMs": 15500,
+    "confidence": null
+  },
+  {
+    "text": " jenga",
+    "startMs": 15840,
+    "endMs": 16180,
+    "timestampMs": 16010,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 16180,
+    "endMs": 16500,
+    "timestampMs": 16340,
+    "confidence": null
+  },
+  {
+    "text": " jiwo",
+    "startMs": 16500,
+    "endMs": 16900,
+    "timestampMs": 16700,
+    "confidence": null
+  },
+  {
+    "text": " lana",
+    "startMs": 17000,
+    "endMs": 17200,
+    "timestampMs": 17100,
+    "confidence": null
+  },
+  {
+    "text": " lima",
+    "startMs": 17200,
+    "endMs": 17660,
+    "timestampMs": 17430,
+    "confidence": null
+  },
+  {
+    "text": " nyi",
+    "startMs": 17660,
+    "endMs": 17900,
+    "timestampMs": 17780,
+    "confidence": null
+  },
+  {
+    "text": " chibaba",
+    "startMs": 17900,
+    "endMs": 18580,
+    "timestampMs": 18240,
+    "confidence": null
+  },
+  {
+    "text": " Tichimu",
+    "startMs": 18760,
+    "endMs": 19440,
+    "timestampMs": 19100,
+    "confidence": null
+  },
+  {
+    "text": " kuwa",
+    "startMs": 19440,
+    "endMs": 19780,
+    "timestampMs": 19610,
+    "confidence": null
+  },
+  {
+    "text": " uli",
+    "startMs": 19780,
+    "endMs": 20140,
+    "timestampMs": 19960,
+    "confidence": null
+  },
+  {
+    "text": " sawa",
+    "startMs": 20140,
+    "endMs": 21200,
+    "timestampMs": 20670,
+    "confidence": null
+  },
+  {
+    "text": " Mutima",
+    "startMs": 22280,
+    "endMs": 22960,
+    "timestampMs": 22620,
+    "confidence": null
+  },
+  {
+    "text": " yali",
+    "startMs": 22960,
+    "endMs": 23300,
+    "timestampMs": 23130,
+    "confidence": null
+  },
+  {
+    "text": " ya",
+    "startMs": 23300,
+    "endMs": 23580,
+    "timestampMs": 23440,
+    "confidence": null
+  },
+  {
+    "text": " kuwa",
+    "startMs": 23580,
+    "endMs": 23980,
+    "timestampMs": 23780,
+    "confidence": null
+  },
+  {
+    "text": " mbango",
+    "startMs": 23980,
+    "endMs": 24660,
+    "timestampMs": 24320,
+    "confidence": null
+  },
+  {
+    "text": " sengil",
+    "startMs": 25480,
+    "endMs": 25480,
+    "timestampMs": 25480,
+    "confidence": null
+  },
+  {
+    "text": " ya",
+    "startMs": 25480,
+    "endMs": 25620,
+    "timestampMs": 25550,
+    "confidence": null
+  },
+  {
+    "text": " vutualang",
+    "startMs": 25620,
+    "endMs": 26800,
+    "timestampMs": 26210,
+    "confidence": null
+  },
+  {
+    "text": " Angamba",
+    "startMs": 26800,
+    "endMs": 27920,
+    "timestampMs": 27360,
+    "confidence": null
+  },
+  {
+    "text": " chola",
+    "startMs": 27920,
+    "endMs": 28200,
+    "timestampMs": 28060,
+    "confidence": null
+  },
+  {
+    "text": " baku",
+    "startMs": 28200,
+    "endMs": 28660,
+    "timestampMs": 28430,
+    "confidence": null
+  },
+  {
+    "text": " halamu",
+    "startMs": 28660,
+    "endMs": 29980,
+    "timestampMs": 29320,
+    "confidence": null
+  },
+  {
+    "text": " muya",
+    "startMs": 30380,
+    "endMs": 30380,
+    "timestampMs": 30380,
+    "confidence": null
+  },
+  {
+    "text": " inayate",
+    "startMs": 30380,
+    "endMs": 31200,
+    "timestampMs": 30790,
+    "confidence": null
+  },
+  {
+    "text": " tatisamu",
+    "startMs": 31200,
+    "endMs": 33000,
+    "timestampMs": 32100,
+    "confidence": null
+  },
+  {
+    "text": " Mdimulambu",
+    "startMs": 33680,
+    "endMs": 34640,
+    "timestampMs": 34160,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 34640,
+    "endMs": 34860,
+    "timestampMs": 34750,
+    "confidence": null
+  },
+  {
+    "text": " muya",
+    "startMs": 34860,
+    "endMs": 35380,
+    "timestampMs": 35120,
+    "confidence": null
+  },
+  {
+    "text": " i",
+    "startMs": 35380,
+    "endMs": 35900,
+    "timestampMs": 35640,
+    "confidence": null
+  },
+  {
+    "text": " suwi",
+    "startMs": 36480,
+    "endMs": 37200,
+    "timestampMs": 36840,
+    "confidence": null
+  },
+  {
+    "text": " ni",
+    "startMs": 37200,
+    "endMs": 37380,
+    "timestampMs": 37290,
+    "confidence": null
+  },
+  {
+    "text": " muya",
+    "startMs": 37380,
+    "endMs": 37880,
+    "timestampMs": 37630,
+    "confidence": null
+  },
+  {
+    "text": " i",
+    "startMs": 37880,
+    "endMs": 39280,
+    "timestampMs": 38580,
+    "confidence": null
+  },
+  {
+    "text": " Abasa",
+    "startMs": 39280,
+    "endMs": 39900,
+    "timestampMs": 39590,
+    "confidence": null
+  },
+  {
+    "text": " bini",
+    "startMs": 39900,
+    "endMs": 40200,
+    "timestampMs": 40050,
+    "confidence": null
+  },
+  {
+    "text": " damchamu",
+    "startMs": 40200,
+    "endMs": 41240,
+    "timestampMs": 40720,
+    "confidence": null
+  },
+  {
+    "text": " zetinele",
+    "startMs": 42000,
+    "endMs": 42780,
+    "timestampMs": 42390,
+    "confidence": null
+  },
+  {
+    "text": " bati",
+    "startMs": 42780,
+    "endMs": 43120,
+    "timestampMs": 42950,
+    "confidence": null
+  },
+  {
+    "text": " yu",
+    "startMs": 43120,
+    "endMs": 43300,
+    "timestampMs": 43210,
+    "confidence": null
+  },
+  {
+    "text": " muya",
+    "startMs": 43300,
+    "endMs": 43740,
+    "timestampMs": 43520,
+    "confidence": null
+  },
+  {
+    "text": " i",
+    "startMs": 43740,
+    "endMs": 44120,
+    "timestampMs": 43930,
+    "confidence": null
+  }
+]
